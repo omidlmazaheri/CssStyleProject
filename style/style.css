@@ -1,0 +1,17 @@
+  body {
+      direction: rtl;
+  }
+
+  h1 {
+      text-align: center;
+      font-size: 58px
+  }
+
+  h2 {
+      color: red;
+  }
+
+  p {
+      background-color: black;
+      color: white;
+  }
